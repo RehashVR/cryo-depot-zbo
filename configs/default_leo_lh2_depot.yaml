@@ -1,0 +1,36 @@
+# Screening baseline for an LEO LH2 propellant depot.
+# Values are literature-order screening defaults, not NIST REFPROP-certified
+# property tables or transient ray-traced thermal model outputs.
+# All temperatures in K, heat in W, lengths in m, durations in days.
+
+mission_name: "LEO LH2 Propellant Depot Baseline"
+
+tank:
+  cryogen: "lh2"
+  diameter_m: 3.0
+  cylinder_length_m: 4.0
+  fill_fraction: 0.90
+  mli_layers: 40
+  mli_layer_density_kg_m2: 0.015
+  surface_absorptivity_alpha: 0.18
+  surface_emissivity_eps: 0.80
+  parasitic_heat_leak_w: 1.2
+  storage_temp_k: null
+
+orbit:
+  orbit_profile: "leo_400km"
+  mission_duration_days: 180.0
+  outer_temp_override_k: null
+  solar_flux_scale: 1.0
+
+cryocooler:
+  enabled: true
+  rejection_temp_k: 270.0
+  carnot_efficiency_fraction: 0.12
+  sizing_margin_factor: 1.25
+  specific_mass_kg_per_we: 0.08
+  solar_array_specific_mass_kg_per_we: 0.025
+  radiator_areal_mass_kg_m2: 6.0
+  radiator_emissivity: 0.85
+  max_boiloff_fraction: 0.05
+  max_power_budget_w: 2000.0
